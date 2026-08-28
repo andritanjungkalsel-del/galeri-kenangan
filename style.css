@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f8;font-family:Arial,sans-serif;color:#222}
+.container{max-width:700px;margin:auto;padding:30px 18px}
+h1{font-size:34px;margin-bottom:5px}
+.subtitle{color:#777;margin-bottom:25px}
+.upload{display:inline-block;background:#16b879;color:white;padding:16px 25px;border-radius:12px;font-weight:bold;cursor:pointer}
+#gallery{margin-top:25px}
+.card{background:white;border-radius:15px;overflow:hidden;margin-bottom:20px;box-shadow:0 5px 20px rgba(0,0,0,.08)}
+.card img{width:100%;display:block;max-height:600px;object-fit:cover}
+.info{padding:15px}
+.date{color:#16a879;font-weight:bold;margin-bottom:8px}
+.delete{width:100%;margin-top:12px;padding:12px;border:0;border-radius:10px;background:#ffe3e3;color:#d33;font-weight:bold;cursor:pointer}
