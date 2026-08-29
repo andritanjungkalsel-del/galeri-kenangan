@@ -104,8 +104,12 @@ function loadGallery(){
      <div class="photo-location">📱 Diunggah dari perangkat</div>
     </div>
    </div>
-   <div class="card-actions"><button class="delete-btn">🗑️ Hapus Foto</button></div>`;
+   <div class="card-actions">
+    <button class="download-btn">⬇️ Download Foto</button>
+    <button class="delete-btn">🗑️ Hapus Foto</button>
+   </div>`;
   card.querySelector(".photo-name").textContent=photo.name;
+  card.querySelector(".download-btn").onclick=()=>downloadPhoto(photo);
   card.querySelector(".delete-btn").onclick=()=>deletePhoto(photo.id);
   gallery.appendChild(card);
  });
@@ -117,4 +121,16 @@ function deletePhoto(id){
  photos=photos.filter(p=>String(p.id)!==String(id));
  localStorage.setItem("galeri_photos",JSON.stringify(photos));
  loadGallery();
+}
+
+function downloadPhoto(photo){
+ const a=document.createElement("a");
+ a.href=photo.image;
+ const safeName=(photo.name||"foto-kenangan")
+   .replace(/[\\/:*?"<>|]/g,"-")
+   .trim();
+ a.download=safeName+".jpg";
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
 }

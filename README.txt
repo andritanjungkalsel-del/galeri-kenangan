@@ -27,3 +27,5 @@ Fitur:
 - Responsif HP
 
 Catatan: penyimpanan localStorage bersifat lokal pada browser/perangkat.
+
+Tambahan: setiap foto memiliki tombol Download Foto untuk menyimpan foto ke perangkat.
